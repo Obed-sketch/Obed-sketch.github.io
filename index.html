@@ -60,6 +60,12 @@
   .edu li{margin-bottom:10px;color:#c9d4e0}
   .edu{margin-left:20px}
   .edu-sub{font-size:1rem;margin:18px 0 6px}
+  .cornerstone{padding-top:36px}
+  .cornerstone-figure{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 42px rgba(0,0,0,.42);background:var(--panel)}
+  .cornerstone-figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center 58%}
+  .cornerstone-caption{position:absolute;right:0;bottom:0;left:0;padding:72px 30px 26px;text-align:center;background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,.78) 58%,rgba(0,0,0,.9))}
+  .cornerstone-caption blockquote{max-width:760px;margin:0 auto;font-size:clamp(1.28rem,3vw,1.85rem);font-weight:700;line-height:1.35;text-shadow:0 2px 12px rgba(0,0,0,.75)}
+  .cornerstone-caption cite{display:block;margin-top:9px;color:var(--accent);font-size:.92rem;font-style:normal;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
   footer{margin-top:56px;border-top:1px solid var(--line);padding:34px 0 46px;text-align:center;color:var(--muted)}
   footer .links{margin-top:10px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
 
@@ -93,7 +99,7 @@
   .chat-body .field textarea{min-height:96px}
   .chat-note{color:var(--muted);font-size:.82rem;margin-top:10px}
   @media (max-width:560px){.chat-fab{right:14px;bottom:14px;padding:12px 17px}.chat-panel{right:14px;bottom:76px}}
-  @media (max-width:560px){h1{font-size:2.1rem}.headline{font-size:1.08rem}}
+  @media (max-width:560px){h1{font-size:2.1rem}.headline{font-size:1.08rem}.cornerstone-figure img{aspect-ratio:4/3}.cornerstone-caption{padding:58px 18px 18px}.cornerstone-caption blockquote{font-size:1.18rem}}
 </style>
 </head>
 <body>
@@ -130,6 +136,17 @@
     <h2><span class="bar">—</span> About</h2>
     <p class="lead">I led information security for the All-Africa Students Union from 2013 to 2019: I authored its first Pan-African Data Privacy &amp; Security Policy, architected its secure cloud infrastructure, and delivered enterprise single sign-on and multi-factor authentication for student identities across a 54-country member network — leading a team of five.</p>
     <p class="lead">I then worked as a tax consultant at Deloitte Tax LLP and as a data scientist at the University of Iowa, building automated, data-driven systems. In 2026 I enlisted in the U.S. Army — deliberately, to serve and to learn the force from the ground up. My goal is to bring a decade of cybersecurity leadership to the Army as a commissioned officer in the Cyber Branch. The projects below are how I keep my hands on the tools: detection, response, API security, and LLM defense — each one tested, measured, and documented.</p>
+  </section>
+
+  <section id="cornerstone" class="cornerstone" aria-labelledby="cornerstone-heading">
+    <h2 id="cornerstone-heading"><span class="bar">—</span> Cornerstone</h2>
+    <figure class="cornerstone-figure">
+      <img src="cornerstone.jpg" width="1600" height="1067" loading="lazy" decoding="async" alt="A massive cornerstone set at the corner of a stone foundation in the El Paso desert at sunrise, with rejected stones piled beside it and the Franklin Mountains in the background">
+      <figcaption class="cornerstone-caption">
+        <blockquote>&ldquo;The stone that the builders rejected has become the chief cornerstone.&rdquo;</blockquote>
+        <cite>Psalm 118:22</cite>
+      </figcaption>
+    </figure>
   </section>
 
   <section id="experience">
